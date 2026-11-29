@@ -33,3 +33,4 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - 2026-11-27: Why your tongue sticks to a frozen pole (Gerald) — TikTok 11/27; YouTube posted 11/28 via vidIQ
 - 2026-11-28: Why does your stomach growl? (Gerald) — TikTok 11/28; YouTube scheduled 11/29 6:17pm (Buffer 2/day limit)
 - 2026-11-28: Why your recorded voice sounds weird / bone conduction (Gerald) — TikTok 11/28; YouTube scheduled 11/30 12:17pm (Buffer 2/day limit)
+- 2026-11-29: Why Mentos make soda explode / nucleation sites (Gerald) — TikTok 11/29; YouTube scheduled 11/30 6:17pm (Buffer 2/day limit)

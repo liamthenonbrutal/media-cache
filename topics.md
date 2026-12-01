@@ -37,3 +37,4 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - 2026-11-29: Why metal sparks in the microwave / fork arcing (Gerald) — TikTok 11/29; YouTube scheduled 12/1 12:17pm (Buffer 2/day limit)
 - 2026-11-30: Why boiling water cracks a cold glass / thermal shock (Gerald) — TikTok 11/30; YouTube scheduled 12/1 6:17pm (Buffer 2/day limit)
 - 2026-11-30: Why toast lands butter side down / rotation vs table height (Gerald) — TikTok 11/30; YouTube scheduled 12/2 12:17pm (Buffer 2/day limit)
+- 2026-12-01: Why soda cans explode in the freezer / ice expansion + CO2 pressure (Gerald) — TikTok 12/1; YouTube scheduled 12/2 6:17pm (Buffer 2/day limit)

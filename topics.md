@@ -39,3 +39,4 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - 2026-11-30: Why toast lands butter side down / rotation vs table height (Gerald) — TikTok 11/30; YouTube scheduled 12/2 12:17pm (Buffer 2/day limit)
 - 2026-12-01: Why soda cans explode in the freezer / ice expansion + CO2 pressure (Gerald) — TikTok 12/1; YouTube scheduled 12/2 6:17pm (Buffer 2/day limit)
 - 2026-12-01: Why your ears pop on a plane / cabin pressure + Eustachian tube (Gerald) — TikTok 12/1; YouTube scheduled 12/3 12:17pm (Buffer 2/day limit)
+- 2026-12-02: Why stepping on a LEGO hurts so much / pressure = force ÷ area + nerve-dense soles (Gerald) — TikTok 12/2; YouTube scheduled 12/3 6:17pm (Buffer 2/day limit)

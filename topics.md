@@ -43,3 +43,4 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - 2026-12-03: Why is ice so slippery? / premelted surface layer, not pressure melting (Gerald) — TikTok 12/3; YouTube scheduled 12/4 12:17pm (Buffer 2/day limit)
 - 2026-12-04: Why pizza burns the roof of your mouth / water+fat hold heat, sticky cheese, airy crust cools fast (Gerald) — TikTok 12/4; YouTube scheduled 12/4 6:17pm (Buffer 2/day limit)
 - 2026-12-04: Why does a parked car turn into an oven? / sunlight absorbed by seats+dash, hot air trapped, metal buckle conducts heat fast (Gerald) — TikTok 12/4; YouTube scheduled 12/5 12:17pm (Buffer 2/day limit)
+- 2026-12-05: Why your phone dies in the cold / cold electrolyte slows Li ions, resistance up, voltage sags below shutdown limit, warming restores charge (Gerald) — TikTok 12/5; YouTube scheduled 12/5 6:17pm (Buffer 2/day limit)

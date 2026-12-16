@@ -22,6 +22,9 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - What happens if you fall through the Earth?
 - Could zombies be real? (zombie-ant fungus)
 
+## Series
+Gerald's bad days: 57
+
 ## Automated episodes
 - 2026-11-26: Why doorknobs shock you / static electricity (Gerald)
 - 2026-11-26: Why paper cuts hurt so much (Gerald)
@@ -59,3 +62,4 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - 2026-12-15: Why eggs explode in the microwave / microwaves heat the water inside the egg, shell + rubbery white trap it, water turning to steam takes ~1,700x more space so pressure builds; it can wait and burst when you poke it as trapped heat flashes to steam; fix = slice it first, never microwave an egg in its shell (Gerald: egg pops in his face from the microwave, then a second one explodes when he pokes it with a fork) — TikTok 12/15; YouTube scheduled 12/15 12:17pm (Buffer 2/day limit)
 - 2026-12-15: Why coffee spills when you walk / every mug has a natural slosh rhythm, footsteps land at almost the same rhythm so each step pushes the coffee at the right moment like pushing a swing (resonance), the slosh grows until it spills; fix = walk slower, don't fill to the brim, hold it from the top like a claw (Gerald: coffee leaps onto his face and sweater, then a second wave lands on his laptop and kills it; ends up buying a lid) — TikTok 12/15; YouTube scheduled 12/15 6:17pm (Buffer 2/day limit)
 - 2026-12-16: Why the tablecloth trick works / inertia: plates at rest stay at rest; the only thing dragging them is friction from the cloth, and friction needs time to speed them up, so a fast yank (~0.1 s) barely moves them; slow or upward pulls give friction time and drag/lift the dishes off; tips = smooth cloth, no hem, pull fast and down (Gerald: yanks it slowly upward and smashes his mom's dishes, nails try #2, then leans on the table and tips everything onto the floor) — TikTok 12/16; YouTube scheduled 12/16 12:17pm (Buffer 2/day limit)
+- 2026-12-16: #57 Why a jar lid gets stuck / sealed hot, steam inside cools and shrinks = low pressure under the lid, outside air squeezes the lid down so the threads grip; fix = pop the seal with a spoon to let air in, or run the lid under hot water so the metal lid expands (Gerald: strains, "Why me?!", lid pops, pickle juice in his face, pickle lands on his head; vote A frozen car door / B stuck zipper) (Gerald) — TikTok 12/16; YouTube 12/16 6:17pm

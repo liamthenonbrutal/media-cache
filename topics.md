@@ -23,7 +23,7 @@ Topics already made. Automated runs: pick something NOT on this list, then appen
 - Could zombies be real? (zombie-ant fungus)
 
 ## Series
-Gerald's bad days: 59
+Gerald's bad days: 60
 
 ## Automated episodes
 - 2026-11-26: Why doorknobs shock you / static electricity (Gerald)
@@ -65,3 +65,4 @@ Gerald's bad days: 59
 - 2026-12-16: #57 Why a jar lid gets stuck / sealed hot, steam inside cools and shrinks = low pressure under the lid, outside air squeezes the lid down so the threads grip; fix = pop the seal with a spoon to let air in, or run the lid under hot water so the metal lid expands (Gerald: strains, "Why me?!", lid pops, pickle juice in his face, pickle lands on his head; vote A frozen car door / B stuck zipper) (Gerald) — TikTok 12/16; YouTube 12/16 6:17pm
 - 2026-12-17: #58 Why car doors freeze shut / melted snow seeps into the rubber door seal, freezes overnight and the ice glues the rubber to the metal frame; yanking can tear the seal or snap the handle; fix = push the door in hard first to crack the ice, then pull; skip boiling water (can crack cold glass) (Gerald: yanks, handle snaps off, "Why me?!", shoulder-push cracks the ice, door opens, roof snow dumps on him; vote A snowball fight / B ice skating) (Gerald) — TikTok 12/17; YouTube 12/17 6:17pm
 - 2026-12-18: #59 Why a snowball won't stick in very cold snow / snow crystals near 0°C have a thin wet skin; squeezing makes the wet skins touch and freeze together into ice bridges = snowball; at -15°C the skins are almost gone so crystals slide apart like sand; best snowball snow is around 0°C (Gerald: snowball crumbles to dust in his hands, "Oh no. It's just dust!", then gets hit in the face by a perfect snowball, "Why me?!"; follows last episode's snowball-fight vote; no viewer comments to use; vote A sledding / B shovel the snow) (Gerald) — TikTok 2026-12-18; YouTube 12/18 6:17pm
+- 2026-12-19: #60 Why a sled won't stop on packed snow / snow has a thin slippery surface layer, packed smooth under the runners it leaves almost no friction, so gravity keeps pulling him downhill and he speeds up; that same low friction is why braking and steering barely grip; tip = drag your feet early and pick a hill with a long, flat runout (Gerald: races downhill screaming "Oh no, oh no, oh no!", "Why me?!", drags his feet too late, THWUMP into a snowbank, head poking out; follows last episode's sledding vote; no viewer comments to use; vote A build a snowman / B shovel the driveway) (Gerald) — TikTok 2026-12-19; YouTube 12/19 6:17pm
